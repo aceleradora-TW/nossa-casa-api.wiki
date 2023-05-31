@@ -34,6 +34,7 @@ Para itens que envolvem código
 * Item desenvolvido em par
 * Entrega cobrindo todos os critérios de aceitação identificados
 * Todo o código commitado em branch específico
+* Branch linkada no card do Github
 * Código atualizado contra a última versão do main
 * Testes locais realizados pelos desenvolvedores
 * Código seguindo as convenções acordadas pela equipe
