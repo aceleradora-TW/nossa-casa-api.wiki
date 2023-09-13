@@ -1,14 +1,19 @@
-# Objetivos
+# Épicos
 
-* Objetivos prioritários ordenados em conjunto com a PO 
-
-# Priorizados
-
-* Item priorizado pela PO como necessário dentro dos nossos objetivos prioritários
+* Entregas priorizadas ordenadas por valor em conjunto com a PO 
+* A entrega deve adicionar valor para a Nossa Casa
+* Normalmente são inciativas que envolvem mais de uma semana de esforço
+* Possui identificador para facilitar relacionamento com restante dos cards do quadro
 
 # Melhorias & Débitos Técnicos
 
 * Melhorias técnicas priorizadas em conjunto com a mentoria técnica
+
+# Priorizados
+
+* Item priorizado pela PO como necessário para os nossos épicos prioritários
+* Quando vinculado a épico, referencia o seu identificador
+
 
 # Especificação: em andamento
 
@@ -40,7 +45,6 @@ Para itens que envolvem código
 * Código seguindo as convenções acordadas pela equipe
 * Quando modificação é significativa, item selecionado ou designado para code review por algum mentor técnico através de um pull request
 * Quando modificação é pequena, code review pode ser feita por alguma outra pessoa de equipe (ou dupla)
-* (depende spike hospedagem) Branch deployado e funcionando em ambiente beta
 
 # Code review: pronto
 
@@ -57,7 +61,7 @@ Somente para itens que modificam código
 # Aceitação: em andamento
 
 * Interface consistente com os padrões estabelecidos para a aplicação
-* Site precisa ser responsivo (não nos preocupamos com o Strapi)
+* Site da Nossa Casa precisa ser responsivo para desktop e não nos preocupamos com o interface Strapi
 * Páginas do site funcionando em Safari, Chrome
 * Critérios de aceitação verificados
 * Stage atualizado e funcionando
@@ -74,6 +78,8 @@ Somente para itens que vão para produção:
 
 Para itens que vão para produção:
 * Item deployado em produção (normalmente as segundas)
+
+
 # Padrão de commits no projeto Nossa Casa:
 
 * test: indica qualquer tipo de criação ou alteração de códigos de teste. 
